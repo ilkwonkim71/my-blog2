@@ -130,6 +130,13 @@ npx serve .
 
 그 뒤 브라우저에서 `http://localhost:8000`을 연다. VS Code의 Live Server 확장도 쓸 수 있다.
 
+## 배포 (GitHub Pages)
+
+- 저장소: https://github.com/ilkwonkim71/my-blog2
+- 사이트: https://ilkwonkim71.github.io/my-blog2/
+- `main` 브랜치 루트(`/`)를 그대로 배포한다. `main`에 push하면 1~2분 뒤 자동으로 반영된다.
+- **`.nojekyll` 파일을 지우지 않는다.** 없으면 GitHub Pages가 Jekyll로 `posts/*.md`를 HTML로 바꿔 버려 원본 마크다운을 불러올 수 없다.
+- 사이트가 `/my-blog2/` 하위 경로에서 열리므로 모든 경로는 상대 경로로 쓴다(`/css/...`처럼 `/`로 시작하지 않는다).
 ## 확인 방법
 
 변경 후에는 다음을 확인한다:
