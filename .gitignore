@@ -1,0 +1,8 @@
+# 브라우저 테스트(Playwright) 결과물
+.playwright-mcp/
+
+# 운영체제/편집기 파일
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
